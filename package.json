@@ -1,0 +1,24 @@
+{
+  "name": "wine-glasses",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "attribution": "Samples from VCSL (https://github.com/sgossner/VCSL)",
+  "samples": {
+    "glass1": "releases/fast/glass1_D#4_Fast_1_Decay.wav",
+    "glass2": "releases/fast/glass2_F#4_Fast_1_Decay.wav",
+    "glass3": "releases/fast/glass3_A#4_Fast_1_Decay.wav",
+    "glass4": "releases/fast/glass4_D5_Fast_1_Decay.wav",
+    "slow_glass1": "releases/slow/glass1_D#4_Slow_1_Decay.wav",
+    "slow_glass2": "releases/slow/glass2_F#4_Slow_1_Decay.wav",
+    "slow_glass3": "releases/slow/glass3_A#4_Slow_1_Decay.wav",
+    "slow_glass4": "releases/slow/glass4_D5_Slow_2_Decay.wav",
+    "sustain_glass1": "sustains/fast/glass1_D#4_Fast_1_Main.wav",
+    "sustain_glass2": "sustains/fast/glass2_F#4_Fast_1_Main.wav",
+    "sustain_glass3": "sustains/fast/glass3_A#4_Fast_1_Main.wav",
+    "sustain_glass4": "sustains/fast/glass4_D5_Fast_1_Main.wav",
+    "sustain_slow_glass1": "sustains/slow/glass1_D#4_Slow_1_Main.wav",
+    "sustain_slow_glass2": "sustains/slow/glass2_F#4_Slow_1_Main.wav",
+    "sustain_slow_glass3": "sustains/slow/glass3_A#4_Slow_1_Main.wav",
+    "sustain_slow_glass4": "sustains/slow/glass4_D5_Slow_2_Main.wav"
+  }
+}
